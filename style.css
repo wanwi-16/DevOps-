@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #dff3ff;
+    text-align: center;
+}
+
+/* หัวข้อ */
+h1 {
+    color: #059e19;
+}
+
+/* กล่องฟอร์ม */
+form {
+    background: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #aaa;
+}
+
+/* ช่องกรอกข้อมูล */
+input, select {
+    padding: 8px;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+/* ปุ่ม */
+button {
+    background: #47ea16;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* เมื่อเอาเมาส์ชี้ */
+button:hover {
+    background: #0752b5;
+}
+
+/* ปุ่มยกเลิก */
+.cancel {
+    background: #999;
+}
+
+.cancel:hover {
+    background: #666;
+}

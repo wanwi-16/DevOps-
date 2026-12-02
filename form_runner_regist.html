@@ -3,10 +3,11 @@
 <head> 
     <meta charset="UTF-8"> 
     <title>ฟอร์มสมัครงานวิ่ง</title> 
+    <link rel="stylesheet" href="style.css">
 </head> 
 <body> 
  <div>  
-    <h1>ฟอร์มใบสมัครงานวิ ่ง Singburi Mini Marathon วันวิสา </h1> 
+    <h1>ฟอร์มใบสมัครงานวิ่ง Singburi Mini Marathon วันวิสา </h1> 
     <form action="register_run.php" method="post"> 
          
         <label>ชื่อ-นามสกุล:</label> 
@@ -26,15 +27,15 @@ required><br><br>
         <label>อีเมล:</label> 
         <input type="email" name="email" 
 placeholder="example@email.com"><br><br> 
-        <label>ประเภทการวิ ่ง:</label> 
+        <label>ประเภทการวิ่ง:</label> 
         <select name="distance" required> 
             <option value="">-- กรุณาเลือก --</option> 
             <option value="3km">ระยะทาง 3 กิโลเมตร</option> 
             <option value="5km">ระยะทาง 5 กิโลเมตร</option> 
         </select><br><br> 
-<label>ขนาดเสื ้อ:</label> 
+<label>ขนาดเสื้อ:</label> 
 <select name="size" required> 
-<option value="">-- เลือกขนาดเสื ้อ --</option> 
+<option value="">-- เลือกขนาดเสื้อ --</option> 
 <option value="S">S</option> 
 <option value="M">M</option> 
 <option value="L">L</option> 
