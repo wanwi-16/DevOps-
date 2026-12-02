@@ -1,0 +1,49 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>ฟอร์มสมัครงานวิ ่ง</title> 
+</head> 
+<body> 
+ <div>  
+    <h1>ฟอร์มใบสมัครงานวิ ่ง Singburi Mini Marathon</h1> 
+    <form action="register_run.php" method="post"> 
+         
+        <label>ชื่อ-นามสกุล:</label> 
+        <input class="tx" type="text" name="fullname" placeholder="กรอกชื่อ
+นามสกุล" required><br><br> 
+ 
+        <label>อายุ:</label> 
+        <input type="number" name="age" min="10" max="100" required> ปี
+<br><br> 
+        <label>เพศ:</label> 
+        <input type="radio" name="gender" value="male"> ชาย 
+        <input type="radio" name="gender" value="female"> หญิง<br><br> 
+ 
+        <label>หมายเลขโทรศัพท์:</label> 
+        <input type="tel" name="phone" placeholder="เช่น 0812345678" 
+required><br><br> 
+        <label>อีเมล:</label> 
+        <input type="email" name="email" 
+placeholder="example@email.com"><br><br> 
+        <label>ประเภทการวิ ่ง:</label> 
+        <select name="distance" required> 
+            <option value="">-- กรุณาเลือก --</option> 
+            <option value="3km">ระยะทาง 3 กิโลเมตร</option> 
+            <option value="5km">ระยะทาง 5 กิโลเมตร</option> 
+        </select><br><br> 
+<label>ขนาดเสื ้อ:</label> 
+<select name="size" required> 
+<option value="">-- เลือกขนาดเสื ้อ --</option> 
+<option value="S">S</option> 
+<option value="M">M</option> 
+<option value="L">L</option> 
+<option value="XL">XL</option> 
+</select><br><br> 
+<button type="submit">ส่งใบสมัคร</button> 
+<button type="reset">ยกเลิก</button> 
+</form> 
+</div>   
+</body> 
+</html> 
+งานที่ 3: Push ไฟล์ขึ้น GitHub
